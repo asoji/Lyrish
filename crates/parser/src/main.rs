@@ -2,7 +2,7 @@ use std::{error::Error};
 
 // a lot of this code is vivian's im just trying to figure it out
 
-const LYRICS: &str = include_str!("../lyrics/5 Seconds of Summer - Red Desert.lrc");
+const LYRICS: &str = include_str!("../../../lyrics/5 Seconds of Summer - Red Desert.lrc");
 
 fn main() -> Result<(), Box<dyn Error>> {
     let mut title: &str = "";
